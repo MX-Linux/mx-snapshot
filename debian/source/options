@@ -2,3 +2,5 @@ tar-ignore
 # CMake build trees and locally built Arch packages.
 tar-ignore = build
 tar-ignore = build-*
+# Earlier Debian packages, source archives and build logs.
+tar-ignore = debs
