@@ -1386,9 +1386,20 @@ void Settings::otherExclusions()
             // matching entries from its state, so snapd registers anew.
             QStringLiteral("var/lib/snapd/device/private-keys-v1/*"),
             QStringLiteral("var/lib/snapd/assertions/asserts-v0/serial/*"),
-            // dkms private signing key: machine specific, not for distribution
-            // (mok.pub stays, as on the ISO, for the prebuilt dkms modules).
+            // Private Secure Boot signing keys: machine specific, not for
+            // distribution. Whoever holds one can sign code this machine trusts.
+            // The certificates stay, so signed kernels and modules still load.
+            // dkms default key (mok.pub stays for the prebuilt dkms modules):
             QStringLiteral("var/lib/dkms/mok.key"),
+            // MOK location recommended by the Debian wiki (from Ubuntu),
+            // e.g. for signing own kernels (MOK.der/MOK.pem stay):
+            QStringLiteral("var/lib/shim-signed/mok/*.priv"),
+            // MX kernel signing key (kernel.crt/kernel.der stay):
+            QStringLiteral("var/lib/mx-sb-keys/kernel.key"),
+            // sbctl's own Secure Boot keys (PK/KEK/db), current and old
+            // location (the .pem certificates stay):
+            QStringLiteral("var/lib/sbctl/keys/*/*.key"),
+            QStringLiteral("usr/share/secureboot/keys/*/*.key"),
         };
         for (const QString &exclusion : resetExcludes) {
             addRemoveExclusion(true, exclusion);
