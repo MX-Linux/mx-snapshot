@@ -4,7 +4,7 @@
     <message>
         <location filename="../src/batchprocessing.cpp" line="92"/>
         <source>Use --allow-omitted-mounts to continue.</source>
-        <translation type="unfinished"/>
+        <translation>Använd --tillåt-utelämnade-monteringar att fortsätta.</translation>
     </message>
     <message>
         <location filename="../src/batchprocessing.cpp" line="105"/>
@@ -807,7 +807,7 @@
     <message>
         <location filename="../src/main.cpp" line="147"/>
         <source>Allow CLI snapshots that omit separately mounted /usr or /var</source>
-        <translation type="unfinished"/>
+        <translation>Tillåt CLI snapshots som utelämnar separat monterade /usr eller /var</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="148"/>
@@ -901,8 +901,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1464"/>
-        <location filename="../src/settings.cpp" line="1571"/>
+        <location filename="../src/settings.cpp" line="1467"/>
+        <location filename="../src/settings.cpp" line="1574"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -1164,12 +1164,12 @@ genom att avlägsna tidigare snapshots och sparade kopior:
     <message>
         <location filename="../src/settings.cpp" line="1309"/>
         <source>Unsupported --compression-level value: %1</source>
-        <translation type="unfinished"/>
+        <translation>Ej stödd --kompressionsnivå värde: %1</translation>
     </message>
     <message>
         <location filename="../src/settings.cpp" line="1312"/>
         <source>Ignoring unsupported mksq_opt in %1: %2</source>
-        <translation type="unfinished"/>
+        <translation>Ignorerar ej stödd mksq_opt i %1: %2</translation>
     </message>
     <message>
         <location filename="../src/settings.cpp" line="1324"/>
@@ -1182,8 +1182,8 @@ genom att avlägsna tidigare snapshots och sparade kopior:
         <translation>Ogiltig lagrad trottel-inställning (%1). Använder 0.</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1462"/>
-        <location filename="../src/settings.cpp" line="1569"/>
+        <location filename="../src/settings.cpp" line="1465"/>
+        <location filename="../src/settings.cpp" line="1572"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Output fil %1 finns redan. Var vänlig använd annat filnamn, eller ta bort den existerande filen.</translation>
     </message>
@@ -1263,12 +1263,12 @@ genom att avlägsna tidigare snapshots och sparade kopior:
         <location filename="../src/systeminfo.cpp" line="28"/>
         <location filename="../src/systeminfo.cpp" line="34"/>
         <source>Could not determine whether /usr and /var are separate mounts.</source>
-        <translation type="unfinished"/>
+        <translation>Kunde inte avgöra om /usr och /var är separata monteringar.</translation>
     </message>
     <message>
         <location filename="../src/systeminfo.cpp" line="44"/>
         <source>The snapshot will omit the mounted contents of %1. The resulting ISO may be unusable.</source>
-        <translation type="unfinished"/>
+        <translation>Snapshotet kommer att utelämna monterat innehåll på %1. Resulterande ISO kan bli oanvändbar.</translation>
     </message>
 </context>
 <context>
@@ -1384,7 +1384,7 @@ genom att avlägsna tidigare snapshots och sparade kopior:
     <message>
         <location filename="../src/work.cpp" line="754"/>
         <source>Could not copy %1 to %2.</source>
-        <translation type="unfinished"/>
+        <translation>Kunde inte kopiera %1 till %2.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="785"/>
@@ -1414,17 +1414,17 @@ genom att avlägsna tidigare snapshots och sparade kopior:
     <message>
         <location filename="../src/work.cpp" line="825"/>
         <source>Could not verify that %1 matches the selected kernel %2. Rebuild the archiso initramfs for this kernel.</source>
-        <translation type="unfinished"/>
+        <translation>Kunde inte verifiera att %1 matchar svald kärna %2. Återuppbygg archiso initramfs för denna kärna.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="841"/>
         <source>Could not verify the archiso live boot hook in %1. Rebuild the initramfs with the archiso hook.</source>
-        <translation type="unfinished"/>
+        <translation>Kunde inte verifiera archiso live boot hook i %1. Återuppbygger initramfs med archiso hook.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="846"/>
         <source>Using %1 with the archiso live boot hook.</source>
-        <translation type="unfinished"/>
+        <translation>Använder %1 med archiso live boot hook.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1395"/>
@@ -1503,7 +1503,7 @@ genom att avlägsna tidigare snapshots och sparade kopior:
     <message>
         <location filename="../src/work.cpp" line="1286"/>
         <source>Could not create %1: %2</source>
-        <translation type="unfinished"/>
+        <translation>Kunde inte skapa %1: %2</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1307"/>

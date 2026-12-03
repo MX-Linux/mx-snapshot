@@ -901,8 +901,8 @@ V případě potřeby můžete vytvořit více volného místa odstraněním př
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1464"/>
-        <location filename="../src/settings.cpp" line="1571"/>
+        <location filename="../src/settings.cpp" line="1467"/>
+        <location filename="../src/settings.cpp" line="1574"/>
         <source>Error</source>
         <translation>Chyba</translation>
     </message>
@@ -1180,8 +1180,8 @@ V případě potřeby můžete vytvořit více volného místa odstraněním př
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1462"/>
-        <location filename="../src/settings.cpp" line="1569"/>
+        <location filename="../src/settings.cpp" line="1465"/>
+        <location filename="../src/settings.cpp" line="1572"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Výstupní soubor %1 již existuje. Prosím vyberte jiný název, nebo vymažte stávající soubor.</translation>
     </message>

@@ -904,8 +904,8 @@ Es wird eine .ISO-Datei erstellt, bootfähig auch von USB-Stick. Es ist typische
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1464"/>
-        <location filename="../src/settings.cpp" line="1571"/>
+        <location filename="../src/settings.cpp" line="1467"/>
+        <location filename="../src/settings.cpp" line="1574"/>
         <source>Error</source>
         <translation>Fehler</translation>
     </message>
@@ -1185,8 +1185,8 @@ gespeicherte Kopien von früheren Schnappschüssen löschen:
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1462"/>
-        <location filename="../src/settings.cpp" line="1569"/>
+        <location filename="../src/settings.cpp" line="1465"/>
+        <location filename="../src/settings.cpp" line="1572"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Die Ausgabedatei %1 existiert bereits. Bitte verwenden Sie einen anderen Dateinamen, oder löschen Sie die existierende Datei.</translation>
     </message>

@@ -145,7 +145,7 @@
     <message>
         <location filename="../src/cmd.cpp" line="288"/>
         <source>Administrator access was not granted (authentication cancelled or denied).</source>
-        <translation type="unfinished"/>
+        <translation>S’u akordua hyrje përgjegjësi (mirëfilltësimi u anulua, ose u hodh poshtë).</translation>
     </message>
 </context>
 <context>
@@ -807,7 +807,7 @@
     <message>
         <location filename="../src/main.cpp" line="147"/>
         <source>Allow CLI snapshots that omit separately mounted /usr or /var</source>
-        <translation type="unfinished"/>
+        <translation>Lejo fotografime CLI që lënë jashtë /usr ose /var të montuara veçmas</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="148"/>
@@ -901,8 +901,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1464"/>
-        <location filename="../src/settings.cpp" line="1571"/>
+        <location filename="../src/settings.cpp" line="1467"/>
+        <location filename="../src/settings.cpp" line="1574"/>
         <source>Error</source>
         <translation>Gabim</translation>
     </message>
@@ -924,12 +924,12 @@
     <message>
         <location filename="../src/main.cpp" line="343"/>
         <source>Another snapshot is already running (MX Snapshot or iso-snapshot-cli). Wait for it to finish, then try again.</source>
-        <translation type="unfinished"/>
+        <translation>Po bëhet tashmë një tjetër fotografim (MX Snapshot, ose iso-snapshot-cli). Prisni të përfundojë, mandej riprovoni.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="349"/>
         <source>Cannot use the lock file %1 (%2). It keeps two snapshots from running at once. Restarting the computer clears it, or an administrator can delete the file.</source>
-        <translation type="unfinished"/>
+        <translation>S’mund të përdoret kartela e kyçjes %1 (%2). Lejon kryerjen e dy fotografimeve njëherësh. Rinisja e kompjuterit e pastron këtë, ose një përgjegjës mund të fshijë kartelën.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="387"/>
@@ -960,7 +960,7 @@
     <message>
         <location filename="../src/settings.cpp" line="402"/>
         <source>No suitable filesystem found for the temp directory. Tried /tmp, /home, and the snapshot directory.</source>
-        <translation type="unfinished"/>
+        <translation>S’u gjet sistem i përshtatshëm kartelash për drejtorinë temp. U provua /tmp, /home dhe drejtoria e fotografimeve.</translation>
     </message>
     <message>
         <location filename="../src/settings.cpp" line="413"/>
@@ -1182,8 +1182,8 @@
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1462"/>
-        <location filename="../src/settings.cpp" line="1569"/>
+        <location filename="../src/settings.cpp" line="1465"/>
+        <location filename="../src/settings.cpp" line="1572"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Kartela përfundim %1 ekziston tashmë. Ju lutemi, përdorni një tjetër emër kartele, ose fshini kartelën ekzistuese.</translation>
     </message>
@@ -1369,7 +1369,7 @@
     <message>
         <location filename="../src/work.cpp" line="732"/>
         <source>Arch ISO template is missing boot/ or efi/ directories.</source>
-        <translation type="unfinished"/>
+        <translation>Gjedhes për ISO Arch i mungon drejtoria boot/ ose efi/.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="735"/>
@@ -1389,17 +1389,17 @@
     <message>
         <location filename="../src/work.cpp" line="785"/>
         <source>Stale archiso initramfs detected, rebuilding...</source>
-        <translation type="unfinished"/>
+        <translation>U pikas initramfs archiso-je jo i freskët, po rimontohet…</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="789"/>
         <source>Could not determine the kernel version of /boot/archiso.img (selected kernel is %1).</source>
-        <translation type="unfinished"/>
+        <translation>S’u përcaktua dot versioni i kernelit të /boot/archiso.img (kerneli i përzgjedhur është %1).</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="792"/>
         <source>Found /boot/archiso.img built for kernel %1, but the selected kernel is %2.</source>
-        <translation type="unfinished"/>
+        <translation>U gjet /boot/archiso.img montuar për kernel %1, por kerneli i përzgjedhur është %2.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="796"/>
@@ -1414,7 +1414,7 @@
     <message>
         <location filename="../src/work.cpp" line="825"/>
         <source>Could not verify that %1 matches the selected kernel %2. Rebuild the archiso initramfs for this kernel.</source>
-        <translation type="unfinished"/>
+        <translation>S’u verifikua dot se %1 përkon me kernelin e përzgjedhur %2. Rimontoni initramfs-në e archiso-s për këtë kernel.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="841"/>
@@ -1449,7 +1449,7 @@
     <message>
         <location filename="../src/work.cpp" line="891"/>
         <source>Could not copy the kernel: </source>
-        <translation type="unfinished"/>
+        <translation>S’u kopjua dot kerneli: </translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="899"/>
@@ -1457,7 +1457,7 @@
         <location filename="../src/work.cpp" line="1062"/>
         <location filename="../src/work.cpp" line="1081"/>
         <source>Could not create the checksum for %1.</source>
-        <translation type="unfinished"/>
+        <translation>S’u krijua dot checksum-i për %1.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="907"/>
@@ -1472,7 +1472,7 @@
     <message>
         <location filename="../src/work.cpp" line="954"/>
         <source>Could not copy the kernel modules or programs into the initrd.</source>
-        <translation type="unfinished"/>
+        <translation>S’u kopjuan dot modulet e kernelit, ose programe, te initrd-ja.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="963"/>
@@ -1518,13 +1518,13 @@
     <message>
         <location filename="../src/work.cpp" line="1324"/>
         <source>Could not make the ISO hybrid; it would not boot correctly from USB.</source>
-        <translation type="unfinished"/>
+        <translation>S’u bë dot hibride ISO-ja; s’do të nisej si duhet nga USB.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1337"/>
         <location filename="../src/work.cpp" line="1345"/>
         <source>Could not create the %1 checksum for the ISO.</source>
-        <translation type="unfinished"/>
+        <translation>S’u krijua dot checksum-i %1 për ISO-n.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1358"/>

@@ -1,3 +1,11 @@
+mx-snapshot (26.12) mx; urgency=medium
+
+  * ISOs made for distribution now leave out private Secure Boot signing
+    keys stored in the standard locations used by shim, sbctl, and MX,
+    while keeping their public certificates.
+
+ -- Adrian <adrian@mxlinux.org>  Thu, 03 Dec 2026 16:44:25 -0500
+
 mx-snapshot (26.11.3) mx; urgency=medium
 
   * ISOs made for distribution now exclude the private key that DKMS
