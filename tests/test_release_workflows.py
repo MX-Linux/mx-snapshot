@@ -117,6 +117,7 @@ _srcdir="mx-snapshot-26.10"
         self.assertIn('Could not check tag', result.stderr)
         self.assertFalse((self.repo / 'aur').exists())
 
+    @unittest.skipUnless((ROOT / 'build.sh').is_file(), 'build.sh is omitted from the OBS source archive')
     def test_clean_preserves_legacy_and_current_arch_packages(self):
         script = self.repo / 'build.sh'
         shutil.copy2(ROOT / 'build.sh', script)
