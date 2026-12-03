@@ -15,20 +15,20 @@ Package-List:
  iso-snapshot-cli deb admin optional arch=any
  mx-snapshot deb admin optional arch=any
 Checksums-Sha1:
- d43943858650b7e2b6ca67f94c507b7412879794 410316 mx-snapshot_26.12.tar.xz
+ 853b784594fea8dd301af6c74efd1708197564d4 410328 mx-snapshot_26.12.tar.xz
 Checksums-Sha256:
- 5f54e386d9e48692d06bfd3d79a4e1074873911c5163ccdfb58193b8a261c6cd 410316 mx-snapshot_26.12.tar.xz
+ d7ced8c1bb6638d79eb0d76f4dc9789f3cc56405db52b1502078340945d470f0 410328 mx-snapshot_26.12.tar.xz
 Files:
- 389ed8d073d6886a637dba5f5cb5c45d 410316 mx-snapshot_26.12.tar.xz
+ 594bbfaab7ab4ff1105c68c2196c4998 410328 mx-snapshot_26.12.tar.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iQFHBAEBCgAxFiEE8ndToY6S45N+YzXncJOMeAZ57pgFAmsR4x0THGFkcmlhbkBt
-eGxpbnV4Lm9yZwAKCRBwk4x4BnnumFhYB/0aNrbeRdE51WYnbpd7NO94XeL7EBD4
-hefoiiegCWuadtDF1PGeliTOKzvxSEtgK1/BiCd3giGrb4H+K3BcM7JA49IE7lMC
-FVTzhG9MFcmQQ0znMLZPdLFkqZRdcIyCgz2uHJTKRIA9TKodSOozBkDDUO0pEu32
-pg/SQJpvIWJMYldlx2sz5+MCOZ0aMXQOtOppny51GTPgpP3vm2MYimIP2cMtvzaN
-QpHna2H1DCLGmO2Aeisl4HsQaCwpXHKzTvqVEkyyjA5xtvNOX3hZG/rP/7XkTjj8
-Oj+lpcxcEMdn1XFbznW89pWRJvTe+ArIwh0G+EDpmUPLmYGccsoipwaF
-=dZJF
+iQFHBAEBCgAxFiEE8ndToY6S45N+YzXncJOMeAZ57pgFAmsR5UwTHGFkcmlhbkBt
+eGxpbnV4Lm9yZwAKCRBwk4x4BnnumMV4B/0e3xlJvypoUocQ1yCGfKpHlu7NOFSp
+fPnkaVB1PSTOcCvU0q2cFoDOaZUJPHfiS8KGOLZflqNZG0e+6rJFyvBk59rnSVM+
+aeqnOdQsn+TMprJRWZWvwV/kxGqlA3rjLW4bsiNIaViAQJ6tPCO+xT0IOmqqGmrQ
+402yDssBa85u55Rl9HYOL5kjo2dbRrDhQgM/0H9eErh1BXaXMeiY1+BbOLJDouks
+vjC0KBl36QJAh8ejz/YXn5dzj/tn0JyCNCBWAEFfId1AU/V6HJxymj9475RHVylU
+ouOcC87c8LsQ4Cy4/j3BwmcDSHj9Jx0f7K6hqD7ligZIpAa+eOtYbuZ8
+=FMVU
 -----END PGP SIGNATURE-----
