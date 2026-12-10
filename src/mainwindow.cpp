@@ -794,6 +794,7 @@ void MainWindow::handleSettingsPage(const QString &file_name)
     }
 
     work.startTimer();
+    settings->logRunOptions();
     prepareForOutput(file_name);
 }
 

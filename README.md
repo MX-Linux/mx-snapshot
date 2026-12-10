@@ -163,6 +163,12 @@ user copy cannot be created, the application uses `/etc/<app>-exclude.list`
 when available, then the packaged list under `/usr/local/share/excludes` or
 `/usr/share/excludes`.
 
+For troubleshooting, look for `Snapshot options:` in the run log. Before the
+size estimate, the GUI and CLI record the selected exclusion categories, the
+exclusion file path, the generated exclusion patterns, and the main snapshot
+settings. Compare these entries with `SIZE EXCLUDES` to see which choices
+produced the reported total.
+
 # ARCH SNAPSHOT SAFETY
 
 Arch cleanup state is stored only in `/run/<app>/cleanup-arch.state`.

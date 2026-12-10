@@ -145,6 +145,7 @@ void Batchprocessing::run()
         return;
     }
     settings->otherExclusions();
+    settings->logRunOptions();
     work.setupEnv();
     abortIfElevationDenied();
     if (work.isCleaningUp()) {

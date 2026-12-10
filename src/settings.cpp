@@ -31,6 +31,7 @@
 #include <QDirIterator>
 #include <QFileInfo>
 #include <QHash>
+#include <QMetaEnum>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QSettings>
@@ -1358,6 +1359,19 @@ void Settings::excludeAll()
     excludeSteam(true);
     excludeVideos(true);
     excludeVirtualBox(true);
+}
+
+void Settings::logRunOptions() const
+{
+    const QByteArray categories = QMetaEnum::fromType<Exclusions>().valueToKeys(exclusions.toInt());
+    qDebug() << "Snapshot options: selected exclusions:" << (categories.isEmpty() ? "none" : categories.constData());
+    qDebug() << "Snapshot options: exclusion file:" << snapshotExcludes.fileName()
+             << "session patterns:" << sessionExcludes;
+    qDebug() << "Snapshot options: output:" << QDir(snapshotDir).filePath(snapshotName) << "work directory:" << workDir;
+    qDebug() << "Snapshot options: accounts:" << (resetAccounts ? "reset" : "preserve")
+             << "live system:" << live << "monthly:" << monthly << "override size:" << overrideSize;
+    qDebug() << "Snapshot options: kernel:" << kernel << "compression:" << compression
+             << "cores:" << cores << "throttle:" << throttle << "MD5:" << makeMd5sum << "SHA256:" << makeSha256sum;
 }
 
 void Settings::otherExclusions()

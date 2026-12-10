@@ -43,6 +43,8 @@ enum Version { Jessie = 8, Stretch, Buster, Bullseye, Bookworm, Trixie, Forky, D
 
 class Settings
 {
+    Q_GADGET
+
 public:
     explicit Settings(const QCommandLineParser &argParser, bool isGuiApp);
 
@@ -88,6 +90,7 @@ public:
     void excludeVirtualBox(bool exclude);
     void handleInitializationError(const QString &error) const;
     void loadConfig(const QString &compressionOptions);
+    void logRunOptions() const;
     void otherExclusions();
     void processArgs(const QCommandLineParser &argParser);
     void processExclArgs(const QCommandLineParser &argParser);
@@ -109,6 +112,7 @@ public:
         VirtualBox = 1 << 9
     };
     Q_DECLARE_FLAGS(Exclusions, Exclude)
+    Q_FLAG(Exclusions)
 
     // Phase 1: Immutable system configuration (const)
     const bool x86;
