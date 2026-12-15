@@ -902,8 +902,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1467"/>
-        <location filename="../src/settings.cpp" line="1574"/>
+        <location filename="../src/settings.cpp" line="1478"/>
+        <location filename="../src/settings.cpp" line="1585"/>
         <source>Error</source>
         <translation>Erro</translation>
     </message>
@@ -1181,8 +1181,8 @@
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1465"/>
-        <location filename="../src/settings.cpp" line="1572"/>
+        <location filename="../src/settings.cpp" line="1476"/>
+        <location filename="../src/settings.cpp" line="1583"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Ficheiro de saída %1 xa existe. Por favor, utiliza outro nome de ficheiro ou elimina o ficheiro existente.</translation>
     </message>

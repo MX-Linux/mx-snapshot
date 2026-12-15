@@ -4,7 +4,7 @@
     <message>
         <location filename="../src/batchprocessing.cpp" line="92"/>
         <source>Use --allow-omitted-mounts to continue.</source>
-        <translation type="unfinished"/>
+        <translation>Useu --allow-omitted-mounts per continuar.</translation>
     </message>
     <message>
         <location filename="../src/batchprocessing.cpp" line="105"/>
@@ -805,7 +805,7 @@
     <message>
         <location filename="../src/main.cpp" line="147"/>
         <source>Allow CLI snapshots that omit separately mounted /usr or /var</source>
-        <translation type="unfinished"/>
+        <translation>Permet instantànies per línia d&apos;ordres que ometen /usr o /var muntats separadament</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="148"/>
@@ -899,8 +899,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1467"/>
-        <location filename="../src/settings.cpp" line="1574"/>
+        <location filename="../src/settings.cpp" line="1478"/>
+        <location filename="../src/settings.cpp" line="1585"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
@@ -1157,12 +1157,12 @@
     <message>
         <location filename="../src/settings.cpp" line="1309"/>
         <source>Unsupported --compression-level value: %1</source>
-        <translation type="unfinished"/>
+        <translation>No suportat --compression-level value: %1</translation>
     </message>
     <message>
         <location filename="../src/settings.cpp" line="1312"/>
         <source>Ignoring unsupported mksq_opt in %1: %2</source>
-        <translation type="unfinished"/>
+        <translation>Ignorant no suportat mksq_opt a %1: %2</translation>
     </message>
     <message>
         <location filename="../src/settings.cpp" line="1324"/>
@@ -1175,8 +1175,8 @@
         <translation>Valor desat de l&apos;accelerador no vàlid (%1). S&apos;usarà 0.</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1465"/>
-        <location filename="../src/settings.cpp" line="1572"/>
+        <location filename="../src/settings.cpp" line="1476"/>
+        <location filename="../src/settings.cpp" line="1583"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>El fitxer de sortida %1 ja hi és. Si us plau, useu un altre nom de fitxer, o esborreu el fitxer existent.</translation>
     </message>
@@ -1256,12 +1256,12 @@
         <location filename="../src/systeminfo.cpp" line="28"/>
         <location filename="../src/systeminfo.cpp" line="34"/>
         <source>Could not determine whether /usr and /var are separate mounts.</source>
-        <translation type="unfinished"/>
+        <translation>No puc determinar si /usr i /var s&apos;han muntat separadament.</translation>
     </message>
     <message>
         <location filename="../src/systeminfo.cpp" line="44"/>
         <source>The snapshot will omit the mounted contents of %1. The resulting ISO may be unusable.</source>
-        <translation type="unfinished"/>
+        <translation>La instantània ometrà els continguts muntats a %1. L&apos;ISO resultant pot no ser útil.</translation>
     </message>
 </context>
 <context>
@@ -1377,7 +1377,7 @@
     <message>
         <location filename="../src/work.cpp" line="754"/>
         <source>Could not copy %1 to %2.</source>
-        <translation type="unfinished"/>
+        <translation>No puc copiar %1 a %2.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="785"/>
@@ -1407,17 +1407,17 @@
     <message>
         <location filename="../src/work.cpp" line="825"/>
         <source>Could not verify that %1 matches the selected kernel %2. Rebuild the archiso initramfs for this kernel.</source>
-        <translation type="unfinished"/>
+        <translation>No puc verificar que %1 concordi amb el kernel seleccionat %2. Torneu a muntar l&apos;archiso initramfs per aquest kernel.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="841"/>
         <source>Could not verify the archiso live boot hook in %1. Rebuild the initramfs with the archiso hook.</source>
-        <translation type="unfinished"/>
+        <translation>No puc verificar el hook d&apos;archiso live boot a %1. Torneu a muntar l&apos;initramfs amb el hook d&apos;archiso.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="846"/>
         <source>Using %1 with the archiso live boot hook.</source>
-        <translation type="unfinished"/>
+        <translation>Usant %1 amb el hook d&apos; archiso live.</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1395"/>
@@ -1496,7 +1496,7 @@
     <message>
         <location filename="../src/work.cpp" line="1286"/>
         <source>Could not create %1: %2</source>
-        <translation type="unfinished"/>
+        <translation>No puc crear %1: %2</translation>
     </message>
     <message>
         <location filename="../src/work.cpp" line="1307"/>

@@ -901,8 +901,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1467"/>
-        <location filename="../src/settings.cpp" line="1574"/>
+        <location filename="../src/settings.cpp" line="1478"/>
+        <location filename="../src/settings.cpp" line="1585"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
@@ -1182,8 +1182,8 @@
         <translation>Ajuste de aceleración almacenado no válido (%1). Se utilizará 0.</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1465"/>
-        <location filename="../src/settings.cpp" line="1572"/>
+        <location filename="../src/settings.cpp" line="1476"/>
+        <location filename="../src/settings.cpp" line="1583"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>El archivo de salida %1 ya existe. Por favor, utilice otro nombre de archivo o elimine el archivo existente.</translation>
     </message>

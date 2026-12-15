@@ -901,8 +901,8 @@
         <location filename="../src/main.cpp" line="388"/>
         <location filename="../src/settings.cpp" line="785"/>
         <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1467"/>
-        <location filename="../src/settings.cpp" line="1574"/>
+        <location filename="../src/settings.cpp" line="1478"/>
+        <location filename="../src/settings.cpp" line="1585"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -1182,8 +1182,8 @@ genom att avlägsna tidigare snapshots och sparade kopior:
         <translation>Ogiltig lagrad trottel-inställning (%1). Använder 0.</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1465"/>
-        <location filename="../src/settings.cpp" line="1572"/>
+        <location filename="../src/settings.cpp" line="1476"/>
+        <location filename="../src/settings.cpp" line="1583"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation>Output fil %1 finns redan. Var vänlig använd annat filnamn, eller ta bort den existerande filen.</translation>
     </message>

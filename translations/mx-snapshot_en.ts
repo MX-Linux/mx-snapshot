@@ -29,105 +29,105 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="178"/>
+        <location filename="../src/batchprocessing.cpp" line="179"/>
         <source>The program will pause the build and open the boot menu in your text editor.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="194"/>
+        <location filename="../src/batchprocessing.cpp" line="195"/>
         <source>The boot-menu editor failed; the snapshot cannot continue with potentially unedited files.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="223"/>
+        <location filename="../src/batchprocessing.cpp" line="224"/>
         <source>Administrator access was not granted; the snapshot cannot continue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="350"/>
+        <location filename="../src/batchprocessing.cpp" line="351"/>
         <source>Detected newer exclusion file at %1 compared to %2. Prompting for action.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="357"/>
+        <location filename="../src/batchprocessing.cpp" line="358"/>
         <source>s</source>
         <comment>CLI excludes prompt: single-letter shortcut for &apos;show diff&apos;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="358"/>
+        <location filename="../src/batchprocessing.cpp" line="359"/>
         <source>u</source>
         <comment>CLI excludes prompt: single-letter shortcut for &apos;use updated default&apos;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="359"/>
+        <location filename="../src/batchprocessing.cpp" line="360"/>
         <source>k</source>
         <comment>CLI excludes prompt: single-letter shortcut for &apos;keep custom (update timestamp)&apos;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="360"/>
+        <location filename="../src/batchprocessing.cpp" line="361"/>
         <source>q</source>
         <comment>CLI excludes prompt: single-letter shortcut for &apos;quit&apos;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="362"/>
+        <location filename="../src/batchprocessing.cpp" line="363"/>
         <source>show diff</source>
         <comment>CLI excludes prompt option label</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="363"/>
+        <location filename="../src/batchprocessing.cpp" line="364"/>
         <source>use updated default</source>
         <comment>CLI excludes prompt option label</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="364"/>
+        <location filename="../src/batchprocessing.cpp" line="365"/>
         <source>keep custom (update timestamp)</source>
         <comment>CLI excludes prompt option label</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="365"/>
+        <location filename="../src/batchprocessing.cpp" line="366"/>
         <source>quit</source>
         <comment>CLI excludes prompt option label</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="368"/>
+        <location filename="../src/batchprocessing.cpp" line="369"/>
         <source>[%1]%2  [%3]%4  [%5]%6  [%7]%8: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="373"/>
+        <location filename="../src/batchprocessing.cpp" line="374"/>
         <source>The exclusion file at %1 is newer than your configured file at %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="389"/>
+        <location filename="../src/batchprocessing.cpp" line="390"/>
         <source>Reverted to updated default exclusion file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="392"/>
+        <location filename="../src/batchprocessing.cpp" line="393"/>
         <source>Could not replace the exclusion file with the updated default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="408"/>
+        <location filename="../src/batchprocessing.cpp" line="409"/>
         <source>No input available to answer the exclusion file prompt; aborting without creating a snapshot.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="411"/>
+        <location filename="../src/batchprocessing.cpp" line="412"/>
         <source>Leaving custom exclusion file unchanged.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/batchprocessing.cpp" line="422"/>
+        <location filename="../src/batchprocessing.cpp" line="423"/>
         <source>Invalid choice. Please select again.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -155,7 +155,7 @@
     <message>
         <location filename="../src/mainwindow.ui" line="14"/>
         <location filename="../src/mainwindow.cpp" line="403"/>
-        <location filename="../src/mainwindow.cpp" line="1041"/>
+        <location filename="../src/mainwindow.cpp" line="1042"/>
         <source>MX Snapshot</source>
         <translation type="unfinished"></translation>
     </message>
@@ -297,7 +297,7 @@
     </message>
     <message>
         <location filename="../src/mainwindow.ui" line="626"/>
-        <location filename="../src/mainwindow.cpp" line="1066"/>
+        <location filename="../src/mainwindow.cpp" line="1067"/>
         <source>Remove Custom Exclusion File</source>
         <translation type="unfinished"></translation>
     </message>
@@ -473,7 +473,7 @@
         <location filename="../src/mainwindow.cpp" line="739"/>
         <location filename="../src/mainwindow.cpp" line="750"/>
         <location filename="../src/mainwindow.cpp" line="790"/>
-        <location filename="../src/mainwindow.cpp" line="1131"/>
+        <location filename="../src/mainwindow.cpp" line="1132"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -606,128 +606,128 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="817"/>
+        <location filename="../src/mainwindow.cpp" line="818"/>
         <source>These services in /etc/systemd/system contain what look like passwords, tokens or keys, and will be included in the snapshot as they are:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="823"/>
+        <location filename="../src/mainwindow.cpp" line="824"/>
         <source>These service files or folders could not be checked for passwords, tokens or keys, and will be included in the snapshot as they are:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="827"/>
+        <location filename="../src/mainwindow.cpp" line="828"/>
         <source>Every system started or installed from this ISO will have them. If the ISO will be shared, remove the credentials from these files or add the files to the exclusion list. Disabling a service is not enough: its files are still copied.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="830"/>
+        <location filename="../src/mainwindow.cpp" line="831"/>
         <source>Continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="832"/>
+        <location filename="../src/mainwindow.cpp" line="833"/>
         <source>Credentials in services</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="840"/>
+        <location filename="../src/mainwindow.cpp" line="841"/>
         <source>Final chance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="842"/>
+        <location filename="../src/mainwindow.cpp" line="843"/>
         <source>Snapshot now has all the information it needs to create an ISO from your running system.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="843"/>
+        <location filename="../src/mainwindow.cpp" line="844"/>
         <source>It will take some time to finish, depending on the size of the installed system and the capacity of your computer.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="845"/>
+        <location filename="../src/mainwindow.cpp" line="846"/>
         <source>OK to start?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/mainwindow.ui" line="824"/>
-        <location filename="../src/mainwindow.cpp" line="855"/>
+        <location filename="../src/mainwindow.cpp" line="856"/>
         <source>Shutdown computer when done.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="901"/>
+        <location filename="../src/mainwindow.cpp" line="902"/>
         <source>Output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="946"/>
+        <location filename="../src/mainwindow.cpp" line="947"/>
         <source>Close</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1021"/>
+        <location filename="../src/mainwindow.cpp" line="1022"/>
         <source>Edit Boot Menu</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1022"/>
+        <location filename="../src/mainwindow.cpp" line="1023"/>
         <source>The program will now pause to allow you to edit any files in the work directory. Select Yes to edit the boot menu or select No to bypass this step and continue creating the snapshot.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1067"/>
+        <location filename="../src/mainwindow.cpp" line="1068"/>
         <source>Revert the exclusion list to the default file? This will overwrite your current exclusions.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1099"/>
+        <location filename="../src/mainwindow.cpp" line="1100"/>
         <source>About %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1101"/>
+        <location filename="../src/mainwindow.cpp" line="1102"/>
         <source>Version: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1102"/>
+        <location filename="../src/mainwindow.cpp" line="1103"/>
         <source>Program for creating a live-CD from the running system for MX Linux</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1104"/>
+        <location filename="../src/mainwindow.cpp" line="1105"/>
         <source>Copyright (c) MX Linux</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1106"/>
+        <location filename="../src/mainwindow.cpp" line="1107"/>
         <source>%1 License</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1119"/>
+        <location filename="../src/mainwindow.cpp" line="1120"/>
         <source>%1 Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1124"/>
+        <location filename="../src/mainwindow.cpp" line="1125"/>
         <source>Select Snapshot Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1132"/>
+        <location filename="../src/mainwindow.cpp" line="1133"/>
         <source>Insufficient free space in the selected directory. Please choose a different location.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1175"/>
+        <location filename="../src/mainwindow.cpp" line="1176"/>
         <source>Confirmation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="1175"/>
+        <location filename="../src/mainwindow.cpp" line="1176"/>
         <source>Are you sure you want to quit the application?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -899,10 +899,10 @@
         <location filename="../src/main.cpp" line="342"/>
         <location filename="../src/main.cpp" line="348"/>
         <location filename="../src/main.cpp" line="388"/>
-        <location filename="../src/settings.cpp" line="785"/>
-        <location filename="../src/settings.cpp" line="794"/>
-        <location filename="../src/settings.cpp" line="1478"/>
-        <location filename="../src/settings.cpp" line="1585"/>
+        <location filename="../src/settings.cpp" line="786"/>
+        <location filename="../src/settings.cpp" line="795"/>
+        <location filename="../src/settings.cpp" line="1492"/>
+        <location filename="../src/settings.cpp" line="1599"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -933,194 +933,194 @@
     </message>
     <message>
         <location filename="../src/main.cpp" line="387"/>
-        <location filename="../src/settings.cpp" line="793"/>
+        <location filename="../src/settings.cpp" line="794"/>
         <source>Current kernel doesn&apos;t support Squashfs, cannot continue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="279"/>
+        <location filename="../src/settings.cpp" line="280"/>
         <source>Exception during initialization: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="234"/>
+        <location filename="../src/settings.cpp" line="235"/>
         <source>Pending Arch bind-root cleanup state but installed-to-live-arch is missing: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="282"/>
+        <location filename="../src/settings.cpp" line="283"/>
         <source>Unknown exception during initialization</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="319"/>
+        <location filename="../src/settings.cpp" line="320"/>
         <source>Could not create work directory. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="402"/>
+        <location filename="../src/settings.cpp" line="403"/>
         <source>No suitable filesystem found for the temp directory. Tried /tmp, /home, and the snapshot directory.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="413"/>
+        <location filename="../src/settings.cpp" line="414"/>
         <source>Could not create temp directory:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="414"/>
+        <location filename="../src/settings.cpp" line="415"/>
         <source>Please check that the parent directory exists and is writable:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="432"/>
+        <location filename="../src/settings.cpp" line="433"/>
         <source>Compression format &apos;%1&apos; is not supported by the current kernel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="438"/>
+        <location filename="../src/settings.cpp" line="439"/>
         <source>Invalid cores setting: %1. Must be between 1 and %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="447"/>
+        <location filename="../src/settings.cpp" line="448"/>
         <source>Invalid throttle setting: %1. Must be between 0 and 99</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="453"/>
+        <location filename="../src/settings.cpp" line="454"/>
         <source>Snapshot directory cannot be empty</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="510"/>
+        <location filename="../src/settings.cpp" line="511"/>
         <source>Snapshot name cannot be empty</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="514"/>
+        <location filename="../src/settings.cpp" line="515"/>
         <source>Snapshot name contains invalid characters: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="466"/>
+        <location filename="../src/settings.cpp" line="467"/>
         <source>Kernel version cannot be empty</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="471"/>
+        <location filename="../src/settings.cpp" line="472"/>
         <source>Kernel file not found: /boot/vmlinuz-%1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="478"/>
+        <location filename="../src/settings.cpp" line="479"/>
         <source>Kernel %1 doesn&apos;t support Squashfs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="525"/>
+        <location filename="../src/settings.cpp" line="526"/>
         <source>Exclusion file does not exist: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="545"/>
+        <location filename="../src/settings.cpp" line="546"/>
         <source>Insufficient free space: %1 KiB available, minimum %2 KiB required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="552"/>
+        <location filename="../src/settings.cpp" line="553"/>
         <source>Insufficient free space in work directory: %1 KiB available, minimum %2 KiB required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="567"/>
+        <location filename="../src/settings.cpp" line="568"/>
         <source>Failed to determine number of CPU cores</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="573"/>
+        <location filename="../src/settings.cpp" line="574"/>
         <source>Configuration file does not exist: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="574"/>
+        <location filename="../src/settings.cpp" line="575"/>
         <source>Using default settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="576"/>
+        <location filename="../src/settings.cpp" line="577"/>
         <source>Cannot read configuration file: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="577"/>
+        <location filename="../src/settings.cpp" line="578"/>
         <source>Error: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="587"/>
+        <location filename="../src/settings.cpp" line="588"/>
         <source>Required tool not found: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="596"/>
+        <location filename="../src/settings.cpp" line="597"/>
         <source>Required directory not found: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="615"/>
+        <location filename="../src/settings.cpp" line="616"/>
         <source>Initialization Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="616"/>
+        <location filename="../src/settings.cpp" line="617"/>
         <source>Failed to initialize application settings:
 
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="783"/>
+        <location filename="../src/settings.cpp" line="784"/>
         <source>Could not find a usable kernel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="784"/>
+        <location filename="../src/settings.cpp" line="785"/>
         <source>Searched for kernel files in /boot/ but none were found or accessible.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="805"/>
+        <location filename="../src/settings.cpp" line="806"/>
         <source>No users found in the system</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="808"/>
+        <location filename="../src/settings.cpp" line="809"/>
         <source>Failed to determine system information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="968"/>
+        <location filename="../src/settings.cpp" line="969"/>
         <source>Used space on / (root): </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="984"/>
+        <location filename="../src/settings.cpp" line="985"/>
         <source>estimated</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="991"/>
+        <location filename="../src/settings.cpp" line="992"/>
         <source>Used space on /home: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1052"/>
+        <location filename="../src/settings.cpp" line="1053"/>
         <source>Free space on %1, where snapshot folder is placed: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1056"/>
+        <location filename="../src/settings.cpp" line="1057"/>
         <source>The free space should be sufficient to hold the compressed data from / and /home
 
       If necessary, you can create more available space
@@ -1130,53 +1130,53 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1209"/>
+        <location filename="../src/settings.cpp" line="1210"/>
         <source>Error reading system configuration file: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1218"/>
+        <location filename="../src/settings.cpp" line="1219"/>
         <source>Error accessing user configuration</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1250"/>
+        <location filename="../src/settings.cpp" line="1251"/>
         <source>Could not create user configuration directory: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1271"/>
+        <location filename="../src/settings.cpp" line="1272"/>
         <source>Could not copy exclusion file from %1 to %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1294"/>
+        <location filename="../src/settings.cpp" line="1295"/>
         <source>Unsupported compression &apos;%1&apos; in configuration, using zstd.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1309"/>
+        <location filename="../src/settings.cpp" line="1310"/>
         <source>Unsupported --compression-level value: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1312"/>
+        <location filename="../src/settings.cpp" line="1313"/>
         <source>Ignoring unsupported mksq_opt in %1: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1324"/>
+        <location filename="../src/settings.cpp" line="1325"/>
         <source>Invalid stored cores setting (%1). Using detected CPU count: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1334"/>
+        <location filename="../src/settings.cpp" line="1335"/>
         <source>Invalid stored throttle setting (%1). Using 0.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1476"/>
-        <location filename="../src/settings.cpp" line="1583"/>
+        <location filename="../src/settings.cpp" line="1490"/>
+        <location filename="../src/settings.cpp" line="1597"/>
         <source>Output file %1 already exists. Please use another file name, or delete the existent file.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1273,7 +1273,7 @@
     </message>
     <message>
         <location filename="../src/work.cpp" line="366"/>
-        <location filename="../src/work.cpp" line="1353"/>
+        <location filename="../src/work.cpp" line="1356"/>
         <source>Done</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1301,25 +1301,25 @@
         <location filename="../src/work.cpp" line="914"/>
         <location filename="../src/work.cpp" line="953"/>
         <location filename="../src/work.cpp" line="962"/>
-        <location filename="../src/work.cpp" line="977"/>
-        <location filename="../src/work.cpp" line="1038"/>
-        <location filename="../src/work.cpp" line="1053"/>
-        <location filename="../src/work.cpp" line="1061"/>
-        <location filename="../src/work.cpp" line="1072"/>
-        <location filename="../src/work.cpp" line="1080"/>
-        <location filename="../src/work.cpp" line="1286"/>
-        <location filename="../src/work.cpp" line="1306"/>
-        <location filename="../src/work.cpp" line="1323"/>
-        <location filename="../src/work.cpp" line="1336"/>
-        <location filename="../src/work.cpp" line="1344"/>
-        <location filename="../src/work.cpp" line="1405"/>
-        <location filename="../src/work.cpp" line="1729"/>
-        <location filename="../src/work.cpp" line="1737"/>
-        <location filename="../src/work.cpp" line="1751"/>
-        <location filename="../src/work.cpp" line="1790"/>
-        <location filename="../src/work.cpp" line="1833"/>
-        <location filename="../src/work.cpp" line="1848"/>
-        <location filename="../src/work.cpp" line="1863"/>
+        <location filename="../src/work.cpp" line="980"/>
+        <location filename="../src/work.cpp" line="1041"/>
+        <location filename="../src/work.cpp" line="1056"/>
+        <location filename="../src/work.cpp" line="1064"/>
+        <location filename="../src/work.cpp" line="1075"/>
+        <location filename="../src/work.cpp" line="1083"/>
+        <location filename="../src/work.cpp" line="1289"/>
+        <location filename="../src/work.cpp" line="1309"/>
+        <location filename="../src/work.cpp" line="1326"/>
+        <location filename="../src/work.cpp" line="1339"/>
+        <location filename="../src/work.cpp" line="1347"/>
+        <location filename="../src/work.cpp" line="1408"/>
+        <location filename="../src/work.cpp" line="1732"/>
+        <location filename="../src/work.cpp" line="1740"/>
+        <location filename="../src/work.cpp" line="1754"/>
+        <location filename="../src/work.cpp" line="1793"/>
+        <location filename="../src/work.cpp" line="1836"/>
+        <location filename="../src/work.cpp" line="1851"/>
+        <location filename="../src/work.cpp" line="1866"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1420,7 +1420,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1395"/>
+        <location filename="../src/work.cpp" line="1398"/>
         <source>Warning</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1446,9 +1446,9 @@
     </message>
     <message>
         <location filename="../src/work.cpp" line="899"/>
-        <location filename="../src/work.cpp" line="978"/>
-        <location filename="../src/work.cpp" line="1062"/>
-        <location filename="../src/work.cpp" line="1081"/>
+        <location filename="../src/work.cpp" line="981"/>
+        <location filename="../src/work.cpp" line="1065"/>
+        <location filename="../src/work.cpp" line="1084"/>
         <source>Could not create the checksum for %1.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1473,142 +1473,142 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1028"/>
+        <location filename="../src/work.cpp" line="1031"/>
         <source>Squashing filesystem...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1039"/>
+        <location filename="../src/work.cpp" line="1042"/>
         <source>Could not create linuxfs file, please check /var/log/%1.log</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1054"/>
-        <location filename="../src/work.cpp" line="1073"/>
+        <location filename="../src/work.cpp" line="1057"/>
+        <location filename="../src/work.cpp" line="1076"/>
         <source>Could not move %1 to the ISO directory.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1277"/>
+        <location filename="../src/work.cpp" line="1280"/>
         <source>Creating CD/DVD image file...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1286"/>
+        <location filename="../src/work.cpp" line="1289"/>
         <source>Could not create %1: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1307"/>
+        <location filename="../src/work.cpp" line="1310"/>
         <source>Could not create ISO file, please check whether you have enough space on the destination partition.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1317"/>
+        <location filename="../src/work.cpp" line="1320"/>
         <source>Making hybrid iso</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1324"/>
+        <location filename="../src/work.cpp" line="1327"/>
         <source>Could not make the ISO hybrid; it would not boot correctly from USB.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1337"/>
-        <location filename="../src/work.cpp" line="1345"/>
+        <location filename="../src/work.cpp" line="1340"/>
+        <location filename="../src/work.cpp" line="1348"/>
         <source>Could not create the %1 checksum for the ISO.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1358"/>
+        <location filename="../src/work.cpp" line="1361"/>
         <source>Success</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1359"/>
+        <location filename="../src/work.cpp" line="1362"/>
         <source>MX Snapshot completed successfully!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1360"/>
+        <location filename="../src/work.cpp" line="1363"/>
         <source>Snapshot took %1 to finish.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1361"/>
+        <location filename="../src/work.cpp" line="1364"/>
         <source>Thanks for using MX Snapshot, run MX Live USB Maker next!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1376"/>
-        <location filename="../src/work.cpp" line="1402"/>
+        <location filename="../src/work.cpp" line="1379"/>
+        <location filename="../src/work.cpp" line="1405"/>
         <source>Installing </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1391"/>
+        <location filename="../src/work.cpp" line="1394"/>
         <source>paru not found; cannot install %1 from the AUR.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1396"/>
+        <location filename="../src/work.cpp" line="1399"/>
         <source>Could not install %1; continuing without the installer.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1405"/>
+        <location filename="../src/work.cpp" line="1408"/>
         <source>Could not install </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1415"/>
+        <location filename="../src/work.cpp" line="1418"/>
         <source>Calculating checksum...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1468"/>
+        <location filename="../src/work.cpp" line="1471"/>
         <source>Building new initrd...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1540"/>
+        <location filename="../src/work.cpp" line="1543"/>
         <source>Rebuilding initramfs with: mkinitcpio %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1729"/>
-        <location filename="../src/work.cpp" line="1751"/>
+        <location filename="../src/work.cpp" line="1732"/>
+        <location filename="../src/work.cpp" line="1754"/>
         <source>Could not create the package list: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1738"/>
+        <location filename="../src/work.cpp" line="1741"/>
         <source>Could not create working directory. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1791"/>
+        <location filename="../src/work.cpp" line="1794"/>
         <source>Could not prepare a safe bind-root overlay. Snapshot cannot continue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1834"/>
-        <location filename="../src/work.cpp" line="1864"/>
+        <location filename="../src/work.cpp" line="1837"/>
+        <location filename="../src/work.cpp" line="1867"/>
         <source>Could not prepare the snapshot bind-root environment.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="1849"/>
+        <location filename="../src/work.cpp" line="1852"/>
         <source>Could not remove this computer&apos;s snap store registration from the snapshot.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="2199"/>
+        <location filename="../src/work.cpp" line="2202"/>
         <source>Calculating total size of excluded files...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/work.cpp" line="2226"/>
+        <location filename="../src/work.cpp" line="2229"/>
         <source>Calculating size of root...</source>
         <translation type="unfinished"></translation>
     </message>
