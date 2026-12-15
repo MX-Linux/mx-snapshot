@@ -966,9 +966,12 @@ void Work::copyNewIso()
                 return;
             }
             const QStringList ucToolDirs = {"/usr/bin", "/usr/local/bin"};
-            if (!QStandardPaths::findExecutable("uc-tool", ucToolDirs).isEmpty()) {
+            const QString ucTool = QStandardPaths::findExecutable("uc-tool", ucToolDirs);
+            if (!ucTool.isEmpty()) {
                 qDebug() << "uc-tool found, injecting ucode into initrd";
-                shell.proc("uc-tool", {"-q", "-i", settings->workDir + "/iso-template/antiX/initrd.gz"});
+                // Desktop sessions can omit /usr/sbin, where uc-tool looks up iucode_tool.
+                const QString ucPath = "PATH=/usr/sbin:" + qEnvironmentVariable("PATH", "/usr/bin:/bin");
+                shell.proc("/usr/bin/env", {ucPath, ucTool, "-q", "-i", initrdFile});
             } else {
                 qDebug() << "uc-tool not found, skipping ucode injection";
             }
